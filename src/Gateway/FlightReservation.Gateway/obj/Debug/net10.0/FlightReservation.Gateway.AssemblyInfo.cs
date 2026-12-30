@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FlightReservation.Gateway")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+965fef13e761e81b1a92740428b56449c93561c7")]
 [assembly: System.Reflection.AssemblyProductAttribute("FlightReservation.Gateway")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FlightReservation.Gateway")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
