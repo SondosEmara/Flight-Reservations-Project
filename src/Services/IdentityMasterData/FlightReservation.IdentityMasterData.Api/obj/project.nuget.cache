@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ib8YwzDwuJM=",
+  "success": true,
+  "projectFilePath": "E:\\New-Begin\\2027\\FlightReservation\\src\\Services\\IdentityMasterData\\FlightReservation.IdentityMasterData.Api\\FlightReservation.IdentityMasterData.Api.csproj",
+  "expectedPackageFiles": [
+    "H:\\Dotnet\\Nuget\\microsoft.aspnetcore.openapi\\11.0.1\\microsoft.aspnetcore.openapi.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}

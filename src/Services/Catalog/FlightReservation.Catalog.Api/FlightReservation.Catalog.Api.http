@@ -1,0 +1,11 @@
+@FlightReservation.Catalog.Api_HostAddress = http://localhost:5196
+
+GET {{FlightReservation.Catalog.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{FlightReservation.Catalog.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

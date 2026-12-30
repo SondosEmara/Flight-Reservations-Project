@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "dgSpecHash": "zWosiU1HC7s=",
+  "success": true,
+  "projectFilePath": "E:\\New-Begin\\2027\\FlightReservation\\src\\Workers\\FlightReservation.Catalog.Indexer\\FlightReservation.Catalog.Indexer.csproj",
+  "expectedPackageFiles": [
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.configuration\\11.0.1\\microsoft.extensions.configuration.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.configuration.binder\\11.0.1\\microsoft.extensions.configuration.binder.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.configuration.commandline\\11.0.1\\microsoft.extensions.configuration.commandline.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.configuration.environmentvariables\\11.0.1\\microsoft.extensions.configuration.environmentvariables.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.configuration.fileextensions\\11.0.1\\microsoft.extensions.configuration.fileextensions.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.configuration.json\\11.0.1\\microsoft.extensions.configuration.json.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.configuration.usersecrets\\11.0.1\\microsoft.extensions.configuration.usersecrets.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.dependencyinjection\\11.0.1\\microsoft.extensions.dependencyinjection.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.diagnostics\\11.0.1\\microsoft.extensions.diagnostics.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.fileproviders.physical\\11.0.1\\microsoft.extensions.fileproviders.physical.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.filesystemglobbing\\11.0.1\\microsoft.extensions.filesystemglobbing.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.hosting\\11.0.1\\microsoft.extensions.hosting.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.logging\\11.0.1\\microsoft.extensions.logging.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.logging.configuration\\11.0.1\\microsoft.extensions.logging.configuration.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.logging.console\\11.0.1\\microsoft.extensions.logging.console.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.logging.debug\\11.0.1\\microsoft.extensions.logging.debug.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.logging.eventlog\\11.0.1\\microsoft.extensions.logging.eventlog.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.logging.eventsource\\11.0.1\\microsoft.extensions.logging.eventsource.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\microsoft.extensions.options.configurationextensions\\11.0.1\\microsoft.extensions.options.configurationextensions.11.0.1.nupkg.sha512",
+    "H:\\Dotnet\\Nuget\\system.diagnostics.eventlog\\11.0.1\\system.diagnostics.eventlog.11.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
