@@ -1,3 +1,45 @@
 <Solution>
-  <Project Path="FlightReservation.Gateway/FlightReservation.Gateway.csproj" Id="8f6d004a-ab48-4d97-a4c6-9380153500e8" />
+  <Folder Name="/src/Gateway/">
+    <Project Path="src/Gateway/FlightReservation.Gateway/FlightReservation.Gateway.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/FlightReservation.Contracts/FlightReservation.Contracts.csproj" />
+    <Project Path="src/Shared/FlightReservation.Core/FlightReservation.Core.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/IdentityMasterData/">
+    <Project Path="src/Services/IdentityMasterData/FlightReservation.IdentityMasterData.Api/FlightReservation.IdentityMasterData.Api.csproj" />
+    <Project Path="src/Services/IdentityMasterData/FlightReservation.IdentityMasterData.Application/FlightReservation.IdentityMasterData.Application.csproj" />
+    <Project Path="src/Services/IdentityMasterData/FlightReservation.IdentityMasterData.Domain/FlightReservation.IdentityMasterData.Domain.csproj" />
+    <Project Path="src/Services/IdentityMasterData/FlightReservation.IdentityMasterData.Infrastructure/FlightReservation.IdentityMasterData.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Catalog/">
+    <Project Path="src/Services/Catalog/FlightReservation.Catalog.Api/FlightReservation.Catalog.Api.csproj" />
+    <Project Path="src/Services/Catalog/FlightReservation.Catalog.Application/FlightReservation.Catalog.Application.csproj" />
+    <Project Path="src/Services/Catalog/FlightReservation.Catalog.Domain/FlightReservation.Catalog.Domain.csproj" />
+    <Project Path="src/Services/Catalog/FlightReservation.Catalog.Infrastructure/FlightReservation.Catalog.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/InventoryBooking/">
+    <Project Path="src/Services/InventoryBooking/FlightReservation.InventoryBooking.Api/FlightReservation.InventoryBooking.Api.csproj" />
+    <Project Path="src/Services/InventoryBooking/FlightReservation.InventoryBooking.Application/FlightReservation.InventoryBooking.Application.csproj" />
+    <Project Path="src/Services/InventoryBooking/FlightReservation.InventoryBooking.Domain/FlightReservation.InventoryBooking.Domain.csproj" />
+    <Project Path="src/Services/InventoryBooking/FlightReservation.InventoryBooking.Infrastructure/FlightReservation.InventoryBooking.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Services/Payment/">
+    <Project Path="src/Services/Payment/FlightReservation.Payment.Api/FlightReservation.Payment.Api.csproj" />
+    <Project Path="src/Services/Payment/FlightReservation.Payment.Application/FlightReservation.Payment.Application.csproj" />
+    <Project Path="src/Services/Payment/FlightReservation.Payment.Domain/FlightReservation.Payment.Domain.csproj" />
+    <Project Path="src/Services/Payment/FlightReservation.Payment.Infrastructure/FlightReservation.Payment.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Workers/">
+    <Project Path="src/Workers/FlightReservation.Catalog.Indexer/FlightReservation.Catalog.Indexer.csproj" />
+    <Project Path="src/Workers/FlightReservation.InventoryBooking.Worker/FlightReservation.InventoryBooking.Worker.csproj" />
+    <Project Path="src/Workers/FlightReservation.Notification.Worker/FlightReservation.Notification.Worker.csproj" />
+    <Project Path="src/Workers/FlightReservation.Payment.Reconciler/FlightReservation.Payment.Reconciler.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FlightReservation.Catalog.Tests/FlightReservation.Catalog.Tests.csproj" />
+    <Project Path="tests/FlightReservation.IdentityMasterData.Tests/FlightReservation.IdentityMasterData.Tests.csproj" />
+    <Project Path="tests/FlightReservation.InventoryBooking.Tests/FlightReservation.InventoryBooking.Tests.csproj" />
+    <Project Path="tests/FlightReservation.Payment.Tests/FlightReservation.Payment.Tests.csproj" />
+  </Folder>
 </Solution>
